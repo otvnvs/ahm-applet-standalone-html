@@ -1,0 +1,7 @@
+{
+  "name": "Shell-Test App (Standalone HTML)",
+  "svgContent": "<path d='M12 2L2 22h20L12 2z'/>",
+  "type": "iframe",
+  "entry": "dist/index.html",
+  "files": ["app.json", "dist/index.html", "dist/app.js", "dist/style.css"]
+}

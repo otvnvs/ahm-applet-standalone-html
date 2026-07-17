@@ -1,0 +1,7 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,sans-serif}
+.standalone{padding:1.5rem;text-align:center}
+.standalone h1{color:#f59e0b}
+.name-input{padding:.5rem;font-size:1rem;border:1px solid #d1d5db;border-radius:6px}
+.greet-btn{margin-left:.5rem;padding:.5rem 1rem;font-size:1rem;cursor:pointer;border:none;border-radius:6px;background:#f59e0b;color:#fff}
+.greeting{margin-top:1rem;font-size:1.25rem;color:#374151}
